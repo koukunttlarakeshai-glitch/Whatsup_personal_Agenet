@@ -1,0 +1,6 @@
+node_modules/
+.env
+*.log
+logs/
+*.tgz
+.DS_Store
